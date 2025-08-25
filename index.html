@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto landing page</title>
+    <link rel="stylesheet" href="CSS/style.css" typr="text/css">
+</head>
+
+<body>
+
+    <main>
+        <header id="cabecalho_pagina">
+            <!--
+                dividido em 3 areas
+                esquerda - links de navegação entre paginas
+                centro - logo do site
+                direita - lupa de pesquisa, carrinho, botão de conectar e logar
+            -->
+            <nav id="menu">
+                <a href="#">Produto</a>
+                <a href="#">Recurso</a>
+                <a href="#">Inspiração</a>
+                <a href="#">Preços</a>
+            </nav>
+            <nav id="logo">
+                <a href="#"><img src="assets/images/figura1.png" alt="logo"></a>
+            </nav>
+            <nav id="elementos">
+                <img src="assets/images/figura4.png" alt="carrinho e lupa">
+                <button id="conectar">Conectar</button>
+                <button id="cadastro" onclick="abrir_modal()">Cadastre-se gratuitamente</button>
+            </nav>
+
+        </header>
+
+        <!-- 
+            dividido em 2 areas
+            esquerda - titulo, texto, botão
+            direita - 2 telas para fazer na mão
+        -->
+
+        <section id="container">
+
+            <section id="esquerda">
+                <h1>
+                    <span id="texto">As lojas do</span>
+                    <span id="texto">Mailchimp já estão</span>
+                    <span id="texto">disponíveis</span>
+                </h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quam perspiciatis voluptas libero
+                    blanditiis suscipit architecto culpa perferendis nesciunt beatae!</p>
+                <button>Saiba mais</button>
+            </section>
+
+            <section id="direita">
+                <div id="janela_maior">
+                    <img src="assets/images/tres_pontinhos.png" alt="tres pontinhos">
+                    <img src="assets/images/carrinho.png" alt="carrinho" id="carrinho">
+
+                    <h3 id="titulo_janela_maior">Big Mood Spa</h3>
+                    <img src="assets/images/figura2.png" alt="produto" id="produto">
+                </div>
+
+                <div id="janela_menor">
+                    <header>
+                        <h3 id="titulo_janela_menor">Shopping Cart</h3>
+                    </header>
+
+                    <img src="assets/images/figua3.png" alt="carrinho com produtos">
+                    <button id="botao_janela_menor">Continue To Checkout</button>
+                </div>
+
+            </section>
+
+        </section>
+
+        <div class="janela_escura">
+            <div class="modal">
+                <div class="fechar" onclick="fechar_modal()">X</div>
+                <form>
+                    <legend>
+                        <h2> Cadastre-se </h2>
+                    </legend>
+                    <br />
+                    <label>Digite seu nome:
+                        <input type="text" size="30" maxlength="30" required/>
+                    </label><br />
+                    <label>Digite seu e-mail:
+                        <input type="mail" size="30" maxlength="30" required/>
+                    </label><br />
+                    <label>Seu gênero:
+                        <select name="genero" required>
+                            <option disabled selected>-- Escolha uma opção --</option>
+                            <option>masculino</option>
+                            <option>feminino</option>
+                            <option>outro</option>
+                        </select>
+                    </label><br />
+
+                    <label>Digite sua senha:
+                        <input type="password" minlength="8" required/>
+                    </label>
+                    <input type="submit" value="enviar" class="enviar" />
+
+                </form>
+
+            </div>
+        </div>
+
+        <footer id="rodape">
+            <div id="row-1"></div>
+            <div id="row-2">
+                <div class="circulos"></div>
+                <div class="circulos"></div>
+                <div class="circulos"></div>
+            </div>
+            <div id="row-3">
+                <p id="texto_footer">© 2025 - Todos os direitos reservados</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
